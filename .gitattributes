@@ -1,0 +1,4 @@
+dashboard.html linguist-generated
+src/template.html linguist-detectable=false
+*.css linguist-detectable=false
+*.sql linguist-detectable
