@@ -1,5 +1,7 @@
 # Subscriber growth and churn tracker
 
+**[Open the live dashboard](https://ishita-agrawal22.github.io/subscriber-churn-dashboard/dashboard.html)**
+
 An interactive dashboard that shows who joins a subscription service, who leaves, and what that does to monthly revenue. Built with Python, SQL (SQLite) and plain HTML and JavaScript.
 
 **The data is synthetic.** `src/generate_data.py` creates 6,463 subscribers of a made-up streaming service over 24 months. This is a personal portfolio project, not client or employer work. The findings below show the analysis method. They say nothing about a real business.
@@ -8,7 +10,7 @@ An interactive dashboard that shows who joins a subscription service, who leaves
 
 ## Open it
 
-Download [`dashboard.html`](dashboard.html) and open it in a browser. It is one file and works offline. Press **Play** to move through the months and watch every number update.
+[Open the live dashboard](https://ishita-agrawal22.github.io/subscriber-churn-dashboard/dashboard.html). It is one file, [`dashboard.html`](dashboard.html), and also works offline. Press **Play** to move through the months and watch every number update.
 
 | Tab | What it answers |
 |---|---|
