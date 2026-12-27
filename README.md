@@ -25,7 +25,7 @@ An interactive dashboard that shows who joins a subscription service, who leaves
 
 December 2025 to November 2026.
 
-1. **Monthly churn averaged 4.2%**: 1,506 people left over 35,787 subscriber-months. Revenue reached ₹18.25 lakh a month in November 2026.
+1. **Monthly churn averaged 4.2%**: 1,506 people left over 35,787 subscriber-months. Revenue reached ₹1.83 million a month in November 2026.
 2. **Low usage is the clearest warning sign.** People watching under 3 hours a week left at 7.8% a month, against 2.4% for those watching over 8 hours.
 3. **Churn peaked at 6.8% in May 2026**, the month after a price rise. "Too expensive" was the reason for 44% of departures in April and May 2026, and 23% in all other months.
 4. **Paid social brings the least loyal subscribers.** They left at 5.6% a month, against 2.9% for referrals.
